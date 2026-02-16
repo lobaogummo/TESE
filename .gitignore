@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Outputs
+results/
+plots/
+*.png
+*.pdf
+*.log
+
+# Data pesada (deixa só data/sample no git)
+data
+
+# OS
+.DS_Store
+Thumbs.db
